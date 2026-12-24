@@ -23,9 +23,9 @@
 - 🔧 Home service and vehicle service apps
 
 ## 📊 GitHub Stats:
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=rathodchiraga&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rathodchiraga&theme=github_dark)<br/>
 ![GitHub streak](https://streak-stats.demolab.com/?user=rathodchiraga&theme=dark&hide_border=false)<br/>
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=rathodchiraga&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rathodchiraga&theme=github_dark)
 
 ---
 [![](https://komarev.com/ghpvc/?username=rathodchiraga&icon=0&color=0)](https://visitcount.itsvg.in)
